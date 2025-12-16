@@ -62,8 +62,8 @@ This Lambda authorizer validates DPoP-bound OAuth 2.0 access tokens for API Gate
 
 ```bash
 # Clone repository
-git clone <repository-url>
-cd fapi-dpop-lambda-authorizer
+git clone https://github.com/aws-samples/sample-fapi2.0-dpop-tokenbinding.git
+cd sample-fapi2.0-dpop-tokenbinding
 
 # Install test dependencies
 pip install -r tests/requirements-test.txt
