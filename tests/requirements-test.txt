@@ -5,7 +5,7 @@ pytest-mock==3.12.0
 moto==4.2.9  # For mocking AWS services
 
 # Runtime dependencies (same as Lambda)
-PyJWT==2.8.0
+PyJWT==2.12.0
 jwcrypto==1.5.6
 cryptography>=42.0.0  # Fixed GHSA-3ww4-gg4f-jr7f vulnerability
 boto3==1.34.0
